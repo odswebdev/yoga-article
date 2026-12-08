@@ -1,0 +1,205 @@
+@font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url('../fonts/open-sans-cyrillic.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url('../fonts/open-sans-latin.woff2') format('woff2');
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #34332e;
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+.page {
+    padding: 48px 20px;
+}
+
+.yogatour {
+    max-width: 1024px;
+    margin: 0 auto;
+    padding: 52px 64px 60px;
+    background: #fffefa;
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    box-shadow: 0 24px 55px rgba(4, 78, 74, 0.3);
+}
+
+.yogatour__header {
+    margin-bottom: 30px;
+}
+
+.yogatour__title,
+.yogatour__section-title {
+    margin: 0;
+    color: #2a2c28;
+    font-weight: 600;
+}
+
+.yogatour__title {
+    font-size: clamp(32px, 5vw, 46px);
+    line-height: 1.15;
+}
+
+.yogatour__section {
+    margin-bottom: 48px;
+}
+
+.yogatour__section-heading {
+    margin-bottom: 22px;
+}
+
+.yogatour__section-title {
+    font-size: 26px;
+    line-height: 1.3;
+}
+
+.yogatour__intro {
+    display: grid;
+    grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
+    align-items: start;
+    gap: 28px;
+    margin-bottom: 40px;
+}
+
+.yogatour__photo {
+    margin: 0;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.yogatour__photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.yogatour__description p {
+    margin: 0 0 14px;
+}
+
+.yogatour__description p:last-child {
+    margin-bottom: 0;
+}
+
+.yogatour__description--wide {
+    margin-bottom: 24px;
+}
+
+.yogatour__program {
+    padding: 24px 26px;
+    background: linear-gradient(135deg, #f0fdfa 0%, #e0f7f5 100%);
+    border-left: 4px solid #14b8a6;
+    border-radius: 10px;
+    box-shadow: 0 10px 26px rgba(20, 184, 166, 0.2);
+}
+
+.yogatour__program-title {
+    margin: 0 0 12px;
+    color: #0f766e;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.yogatour__list {
+    margin: 0;
+    padding-left: 21px;
+}
+
+.yogatour__list li {
+    margin: 5px 0;
+}
+
+.yogatour__teacher {
+    margin: 18px 0 0;
+}
+
+.yogatour__table-wrap {
+    overflow-x: auto;
+    border: 1px solid #d8ece9;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(4, 78, 74, 0.12);
+}
+
+.yogatour__table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.yogatour__table th,
+.yogatour__table td {
+    padding: 13px 16px;
+    border: 1px solid #d8ece9;
+    vertical-align: top;
+}
+
+.yogatour__table thead th {
+    background: linear-gradient(90deg, #2dd4bf, #14b8a6);
+    border-color: #14b8a6;
+    color: #fff;
+    font-weight: 700;
+}
+
+.yogatour__date {
+    width: 34%;
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .page {
+        padding: 18px 12px;
+    }
+
+    .yogatour {
+        padding: 32px 24px 36px;
+    }
+
+    .yogatour__section {
+        margin-bottom: 36px;
+    }
+
+    .yogatour__section-title {
+        font-size: 25px;
+    }
+
+    .yogatour__intro {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .yogatour__photo {
+        max-width: 460px;
+    }
+}
+
+@media (max-width: 320px) {
+    .yogatour {
+        padding: 26px 18px 30px;
+    }
+
+    .yogatour__table {
+        min-width: 470px;
+    }
+
+    .yogatour__table th,
+    .yogatour__table td {
+        padding: 11px 12px;
+        font-size: 14px;
+    }
+}
