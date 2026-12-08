@@ -54,14 +54,11 @@ body {
 .yogatour__title {
     font-size: clamp(32px, 5vw, 46px);
     line-height: 1.15;
+    margin-bottom: 30px;
 }
 
 .yogatour__section {
     margin-bottom: 48px;
-}
-
-.yogatour__section-heading {
-    margin-bottom: 22px;
 }
 
 .yogatour__section-title {
